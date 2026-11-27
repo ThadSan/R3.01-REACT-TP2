@@ -1,6 +1,12 @@
-import StatBar from "./components/StatBar.jsx";
-import './App.css'
+
+
+import StatBars from "./components/StatBars.jsx";
+import './App.css';
 
 export default function App() {
-    return <StatBar name={"John"} current={123} max={234} type={"mana"}/>;
+    return (
+        <div className="proposal">  
+            <h1 className="proposal-label">stats de la RB19</h1>
+            <StatBars />
+        </div>);
 }
